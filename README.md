@@ -618,3 +618,5 @@ Note AWS charges to use dashboard moniting. Azure doesn't charge, it comes as a 
     - sudo apt-get install apache2-utils
     - ab -n 1000 -c 100 http://<app VM's IP address>/
     - ab -n 10000 -c 200 http://<app VM's IP address>/
+
+Editing readme 
